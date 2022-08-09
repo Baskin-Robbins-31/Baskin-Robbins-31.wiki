@@ -10,5 +10,5 @@
 
 |   김민석   |   김채린   |   손재영   |   신민경   |
 |:----------:|:----------:|:----------:|:----------:|
-|[@nalsae](https://github.com/nalsae)|[@nalsae](https://github.com/nalsae)|[@chaerin-dev](https://github.com/chaerin-dev)|[@pereng11](https://github.com/pereng11)|[@minkyung00](https://github.com/minkyung00)|
+|[@nalsae](https://github.com/nalsae)|[@chaerin-dev](https://github.com/chaerin-dev)|[@pereng11](https://github.com/pereng11)|[@minkyung00](https://github.com/minkyung00)|
 |<img src="https://avatars.githubusercontent.com/nalsae" width="100">|<img src="https://avatars.githubusercontent.com/chaerin-dev" width="100">|<img src="https://avatars.githubusercontent.com/pereng11" width="100">|<img src="https://avatars.githubusercontent.com/minkyung00" width="100">|
