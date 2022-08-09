@@ -15,3 +15,4 @@
 
 ## 🔧 사용 기술
 
+https://img.shields.io/badge/style-forthebage-red?style=for-the-badge
