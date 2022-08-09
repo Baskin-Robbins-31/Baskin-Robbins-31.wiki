@@ -2,7 +2,7 @@
 
 한국 배스킨라빈스 웹 사이트의 메인 페이지와 아이스크림 메뉴 페이지를 개선하는 프로젝트입니다.
 
-## 📝 결과물
+## 📝 개선 결과
 
 * 원본 웹 사이트 : http://www.baskinrobbins.co.kr/
 * 개선 웹 사이트 : https://baskin-robbins-31.github.io/Baskin-Robbins-31/
