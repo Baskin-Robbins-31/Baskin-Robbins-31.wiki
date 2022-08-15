@@ -1,0 +1,7 @@
+# 1. 🏠 홈
+
+[홈으로 바로 가기](https://github.com/Baskin-Robbins-31/Baskin-Robbins-31/wiki)
+
+# 2. ☕ 데일리 스크럼
+
+[7월 30일 ~ 7월 31일](https://github.com/Baskin-Robbins-31/Baskin-Robbins-31/wiki/7%EC%9B%94-30%EC%9D%BC-~-7%EC%9B%94-31%EC%9D%BC)
